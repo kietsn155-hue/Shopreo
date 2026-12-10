@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d20">
+<meta name="description" content="SHOPREO.COM - Dịch vụ cày thuê Blox Fruits. Xem bảng giá và đặt dịch vụ qua Zalo.">
+<title>SHOPREO.COM | Blox Fruits Services</title>
+<style>
+:root{--bg:#070b18;--panel:#111a31;--panel2:#172342;--text:#f4f7ff;--muted:#aab6d2;--cyan:#36d9ff;--purple:#a855f7;--gold:#ffc94a;--green:#45e69a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#1c2c61 0,transparent 48%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080d20eF;backdrop-filter:blur(14px);border-bottom:1px solid #29375c}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:1000;font-size:23px;letter-spacing:.5px;color:#ffcf4a;text-shadow:0 0 18px #ff9d3155}.brand span{color:#fff}
+nav{display:flex;gap:20px;color:#d6def3;font-size:14px}nav a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 17px;font-weight:800;background:linear-gradient(110deg,#10b9ec,#6555ff);color:white;cursor:pointer;box-shadow:0 8px 25px #1b8cff33}
+.hero{padding:38px 0 28px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}.eyebrow{display:inline-block;padding:6px 11px;border:1px solid #3975a9;border-radius:99px;color:#8ceaff;background:#102744;font-size:12px;font-weight:800;letter-spacing:1px}
+h1{font-size:clamp(34px,5vw,60px);line-height:1.03;margin:16px 0 12px;letter-spacing:-1.5px}h1 span{color:var(--gold);text-shadow:0 0 25px #ffb52e55}.lead{color:var(--muted);max-width:520px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn.secondary{background:#182541;border:1px solid #35496f;box-shadow:none}.hero-art{border-radius:22px;overflow:hidden;border:1px solid #42558b;box-shadow:0 0 35px #277bff2b}.hero-art img{width:100%;display:block}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px auto 36px}.trust div{background:#101a31;border:1px solid #26385f;border-radius:14px;padding:14px;text-align:center;font-weight:800}.trust b{display:block;color:var(--cyan);font-size:13px}
+section{padding:24px 0 38px}.section-head{text-align:center;margin-bottom:22px}.section-head h2{font-size:clamp(25px,4vw,36px);margin:0 0 7px}.section-head p{color:var(--muted);margin:0}.filters{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:18px 0 22px}.filter{border:1px solid #34476e;color:#dbe5ff;background:#111a31;border-radius:99px;padding:9px 14px;cursor:pointer;font-weight:700}.filter.active,.filter:hover{background:#17436a;border-color:#35cfff;color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:linear-gradient(155deg,#172342,#0e162b);border:1px solid #2d416c;border-radius:17px;padding:17px;position:relative;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#48cfff;box-shadow:0 12px 28px #006eff22}.card h3{margin:0 0 12px;font-size:18px}.tag{font-size:10px;letter-spacing:.8px;color:#81e7ff;font-weight:900;text-transform:uppercase}.item{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #293858;font-size:13px}.item span:first-child{color:#dce5f8}.price{white-space:nowrap;color:#ffd36a;font-weight:900}.add{width:100%;margin-top:12px;padding:10px;border:1px solid #3c5c8b;background:#1a2d50;color:#eaf6ff;border-radius:10px;font-weight:800;cursor:pointer}.add:hover{background:#244878}
+.orderbox{background:linear-gradient(120deg,#151e3c,#10172b);border:1px solid #3b4d79;border-radius:20px;padding:22px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.orderbox h2{margin:0 0 5px}.orderbox p{margin:0;color:var(--muted)}.cart-count{color:var(--gold);font-weight:900}.contact{display:grid;grid-template-columns:1fr 1fr;gap:15px}.contact-card{background:#111a31;border:1px solid #2b3e67;border-radius:16px;padding:20px}.contact-card h3{margin:0 0 7px}.contact-card p{color:var(--muted);margin:0 0 12px}.contact-card a{color:#77e5ff;font-weight:900}
+footer{border-top:1px solid #243454;margin-top:25px;padding:25px 0;color:#9eabc8;text-align:center;font-size:13px}
+.modal-bg{position:fixed;inset:0;background:#020611c9;display:none;align-items:center;justify-content:center;padding:18px;z-index:50}.modal-bg.show{display:flex}.modal{width:min(520px,100%);background:#111b34;border:1px solid #48608e;border-radius:18px;padding:22px;box-shadow:0 20px 70px #0009}.modal h2{margin:0 0 8px}.modal p{color:var(--muted)}.modal input,.modal textarea{width:100%;padding:12px;margin:6px 0 12px;background:#080f22;border:1px solid #34476c;border-radius:10px;color:white;font:inherit}.modal textarea{min-height:80px;resize:vertical}.modal-actions{display:flex;gap:10px;flex-wrap:wrap}.close{background:#25324f;color:white;border:1px solid #405477;border-radius:10px;padding:12px 16px;cursor:pointer}
+.empty{color:#9eabc8;font-size:13px;margin-top:8px}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:650px;margin:auto}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:10px;font-size:12px}.nav .btn{padding:10px 12px}}
+@media(max-width:560px){.nav{height:60px}.brand{font-size:19px}nav a:not(:last-child){display:none}.hero{padding-top:25px}.trust{gap:7px}.trust div{font-size:12px;padding:11px 5px}.trust b{font-size:11px}.grid{grid-template-columns:1fr}.card{padding:16px}.orderbox{grid-template-columns:1fr}.orderbox .btn{width:100%}.contact{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">SHOP<span>REO</span>.COM</a>
+  <nav><a href="#dich-vu">Dịch vụ</a><a href="#dat-hang">Đặt hàng</a><a href="#lien-he">Liên hệ</a></nav>
+  <a class="btn" href="https://zalo.me/0395778931" target="_blank" rel="noopener">Chat Zalo</a>
+</div></header>
+<main>
+<div class="wrap hero">
+  <div class="hero-grid">
+    <div><span class="eyebrow">BLOX FRUITS SERVICE</span>
+      <h1>CÀY THUÊ <span>BLOX FRUITS</span></h1>
+      <p class="lead">SHOPREO.COM – Tổng hợp dịch vụ cày thuê Blox Fruits. Chọn dịch vụ, thêm vào danh sách và gửi yêu cầu qua Zalo.</p>
+      <div class="hero-actions"><a class="btn" href="#dich-vu">Khám phá dịch vụ</a><a class="btn secondary" href="#bang-gia">Xem bảng giá gốc</a></div>
+    </div>
+    <div class="hero-art"><img src="assets/bang-gia-blox-fruits.png" alt="Bảng giá dịch vụ cày thuê Blox Fruits ShopReo"></div>
+  </div>
+  <div class="trust"><div>⚡ NHANH CHÓNG<b>Tiếp nhận yêu cầu</b></div><div>🛡️ UY TÍN<b>Trao đổi rõ ràng</b></div><div>💎 GIÁ TỐT<b>Giá niêm yết</b></div></div>
+</div>
+<section id="dich-vu"><div class="wrap">
+  <div class="section-head"><h2>DANH SÁCH DỊCH VỤ</h2><p>Chọn dịch vụ bạn cần để thêm vào yêu cầu đặt hàng.</p></div>
+  <div class="filters" id="filters"></div><div class="grid" id="catalog"></div>
+</div></section>
+<section id="dat-hang"><div class="wrap">
+  <div class="orderbox"><div><h2>YÊU CẦU ĐẶT DỊCH VỤ</h2><p>Đã chọn: <span class="cart-count" id="count">0 dịch vụ</span>. Nhấn gửi để mở Zalo với nội dung đơn hàng.</p><div class="empty" id="selected">Chưa chọn dịch vụ nào.</div></div><button class="btn" id="checkout">Gửi yêu cầu qua Zalo</button></div>
+</div></section>
+<section id="bang-gia"><div class="wrap">
+  <div class="section-head"><h2>BẢNG GIÁ GỐC</h2><p>Ảnh bảng giá do SHOPREO.COM cung cấp.</p></div>
+  <div class="hero-art"><img src="assets/bang-gia-blox-fruits.png" alt="Bảng giá đầy đủ SHOPREO.COM"></div>
+</div></section>
+<section id="lien-he"><div class="wrap">
+  <div class="section-head"><h2>LIÊN HỆ SHOP</h2><p>Cần tư vấn dịch vụ? Liên hệ trực tiếp với shop.</p></div>
+  <div class="contact"><div class="contact-card"><h3>💬 Zalo SHOPREO</h3><p>Trao đổi dịch vụ và xác nhận thông tin đơn hàng.</p><a href="https://zalo.me/0395778931" target="_blank" rel="noopener">0395778931 – Nhắn Zalo</a></div><div class="contact-card"><h3>📌 Lưu ý</h3><p>Giá hiển thị theo bảng giá được cung cấp. Vui lòng xác nhận lại phạm vi công việc và giá cuối cùng với shop trước khi bắt đầu.</p></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 SHOPREO.COM · BLOX FRUITS SERVICES · Zalo: 0395778931</div></footer>
+<div class="modal-bg" id="modal"><div class="modal"><h2>Gửi yêu cầu dịch vụ</h2><p>Điền tên hiển thị (không nhập mật khẩu tài khoản game). Nội dung sẽ được gửi qua Zalo để shop xác nhận.</p><label>Tên / biệt danh</label><input id="customer" placeholder="Nhập tên của bạn"><label>Ghi chú (không bắt buộc)</label><textarea id="note" placeholder="Ví dụ: thời gian mong muốn, yêu cầu thêm..."></textarea><div class="modal-actions"><button class="btn" id="send">Mở Zalo gửi đơn</button><button class="close" id="close">Đóng</button></div></div></div>
+<script>
+const groups = [
+{ name:"Cày Level", icon:"⚡", items:[["Lv 1 → 700","10k"],["Lv 700 → 1500","15k"],["Lv 1500 → max","15k"],["Level 1–Max","30k"],["Làm nhiệm vụ ăn 2800–3000","30k"]] },
+{ name:"Cày Mastery", icon:"⚔️", items:[["1 → 300 (vũ khí)","5k"],["1 → 600 (vũ khí)","20k"],["1 → 300 (cây trái)","10k"],["1 → 600 (cây trái)","40k"]] },
+{ name:"Cày Beli & Fragment", icon:"💰", items:[["5M Beli","10k"],["10M Beli","20k"],["50M Beli","100k"],["100M Beli","200k"],["5K Fragment","5k"],["10K Fragment","10k"],["20K Fragment","20k"]] },
+{ name:"Lấy tộc V2 / V3", icon:"🗡️", items:[["Người V2 / V3","2k / 2k"],["Thỏ V2 / V3","2k / 2k"],["Cá V2 / V3","2k / 3k"],["Thiên thần V2 / V3","2k / 3k"],["Quỷ V2 / V3","2k / 5k"],["Cyborg V2 / V3","2k / Free"],["Lấy Cyborg V1","20k"],["Lấy tộc Quỷ V1","20k"]] },
+{ name:"V4 – Gear", icon:"⚙️", items:[["Gặt cần A–Z","20k"],["1 Gear","10k"],["2 Gear","20k"],["3 Gear","30k"],["Full Gear (tộc thường)","40k"],["Full Gear (tộc Cyborg)","50k"],["Đánh Rip Indra","10k"],["Đánh Dung nham King","10k"]] },
+{ name:"Raid trái ác quỷ", icon:"🍎", items:[["Raid thường V2 full chiêu","15k"],["Raid Mochi full chiêu","20k"]] },
+{ name:"Nhiệm vụ – Vật phẩm", icon:"👑", items:[["Sanguine Art (không bao gồm Leviathan)","10k"],["Godhuman","40k"],["Kéo tím về Tiki","40k"],["Kéo tím về Hydra","50k"],["Lấy nguyền thạch (bóng tối) – 1 cái","5k / 1 cái"]] },
+{ name:"Draco", icon:"🐉", items:[["Draco V1","15k"],["Draco V2","15k"],["Draco V3","10k"],["Draco V4 1 Gear","10k"],["Draco V4 Full Gear","50k"],["Lấy súng rồng","15k"],["Lấy kiếm rồng","20k"],["Lấy full 8 đai","40k"]] }
+];
+const catalog=document.getElementById("catalog"), filters=document.getElementById("filters");
+let selected=[], active="Tất cả";
+function moneyLabel(v){return v}
+function renderFilters(){filters.innerHTML="";["Tất cả",...groups.map(g=>g.name)].forEach(n=>{let b=document.createElement("button");b.className="filter"+(active===n?" active":"");b.textContent=n;b.onclick=()=>{active=n;renderFilters();renderCatalog()};filters.appendChild(b)})}
+function renderCatalog(){catalog.innerHTML="";groups.filter(g=>active==="Tất cả"||g.name===active).forEach(g=>{let c=document.createElement("article");c.className="card";let h=document.createElement("h3");h.textContent=g.icon+" "+g.name;c.appendChild(h);let tag=document.createElement("div");tag.className="tag";tag.textContent="SHOPREO SERVICE";c.appendChild(tag);g.items.forEach(([name,price])=>{let row=document.createElement("div");row.className="item";let n=document.createElement("span");n.textContent=name;let p=document.createElement("span");p.className="price";p.textContent=moneyLabel(price);row.append(n,p);c.appendChild(row);let btn=document.createElement("button");btn.className="add";btn.textContent=selected.some(x=>x.name===name&&x.group===g.name)?"✓ Đã chọn":"+ Thêm dịch vụ";btn.onclick=()=>toggle(g.name,name,price);c.appendChild(btn)});catalog.appendChild(c)})}
+function toggle(group,name,price){let i=selected.findIndex(x=>x.group===group&&x.name===name);if(i>=0)selected.splice(i,1);else selected.push({group,name,price});renderCatalog();renderSelected()}
+function renderSelected(){document.getElementById("count").textContent=selected.length+" dịch vụ";document.getElementById("selected").textContent=selected.length?selected.map(x=>x.group+": "+x.name+" ("+x.price+")").join(" • "):"Chưa chọn dịch vụ nào."}
+renderFilters();renderCatalog();
+const modal=document.getElementById("modal");
+document.getElementById("checkout").onclick=()=>{if(!selected.length){alert("Bạn hãy chọn ít nhất một dịch vụ trước nhé.");return}modal.classList.add("show")};
+document.getElementById("close").onclick=()=>modal.classList.remove("show");
+document.getElementById("send").onclick=()=>{let customer=document.getElementById("customer").value.trim();let note=document.getElementById("note").value.trim();let lines=selected.map((x,i)=>(i+1)+". "+x.group+" – "+x.name+": "+x.price).join("\n");let msg="SHOPREO.COM – YÊU CẦU DỊCH VỤ BLOX FRUITS\nTên: "+(customer||"Chưa cung cấp")+"\n"+lines+"\nGhi chú: "+(note||"Không có")+"\nNhờ shop xác nhận giá và thông tin đơn hàng.";window.open("https://zalo.me/0395778931?text="+encodeURIComponent(msg),"_blank");modal.classList.remove("show")};
+modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("show")});
+</script>
+</body></html>
